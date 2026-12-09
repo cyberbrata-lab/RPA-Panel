@@ -1,0 +1,59 @@
+T	CODE
+B	CHAT-ALARM	:chatalarm AFK	0
+B	ALARM-CHECK	AFK	0
+B	CLEAR-HISTORY	:clearhist	0
+B	CLEAR-CHAT	:clearchat	0
+B	WALK-BLOCK	:walkblock	0
+B	F-SINGLE	:dc	0
+B	F-DOUBLE	:nodc	0
+B	ANTI-AFK	:afk	0
+T	GREETING
+B	WELCOME-1	:shout Welcome to RPA|	0
+B	WELCOME-2	:shout Welcome to RPA||	0
+B	WELCOME-BACK-1	:shout Welcome Back|	0
+B	WELCOME-BACK-2	:shout Welcome Back||	0
+B	CONGRATS-1	:shout CONGRATULATION|	0
+T	PROMOTED
+B	WAVE	o/	0
+B	ATT-SIR	Yes, Sir	0
+B	ATT-MA'AM	Yes, Ma'am	0
+B	TY-1	Thankyou^^||	0
+B	TY-2	:shout Thankyou^^||	0
+T	COMMAND
+B	FTF	:in	0
+B	FTST	:gate	0
+B	FTS-GREEN	:green	0
+B	FTS-YELLOW	:yellow	0
+B	FTS-RED	:red	0
+B	FTT	:train	0
+B	FTT-CHECK	:check	0
+B	FTT-CADET	cadet	0
+B	FTT-SECURITY	security	0
+B	FTT-TRAINER	trainer	0
+B	FTT-COMMAND	command	0
+B	WAVE	o/	0
+T	PAY
+B	EMPIRE	empire	1
+B	FUTURE	future	1
+B	GOALS	goals	1
+B	INSPIRE	inspire	1
+B	MONEY	money	1
+B	SUCCESS	success	1
+B	GATE	:usefurni 2147418563	0
+B	GO	@GO	0
+B	TIME	:time	0
+B	POINT	:points	0
+T	STATION
+B	FTF-1	:movetofurni 819570339	0
+B	FTF-2	:movetofurni 819605728	0
+B	FTF-3	:movetofurni 819653676	0
+B	FTF-4	:movetofurni 819544318	0
+B	FTF-5	:movetofurni 819664005	0
+B	FTF-6	:movetofurni 819625424	0
+B	FTF-7	:movetofurni 819583188	0
+B	FTF-8	:movetofurni 819560260	0
+B	FTS-1	:movetofurni 2147418870	0
+B	FTS-2	:movetofurni 2147418512	0
+B	FTT	:movetofurni 2147418817	0
+B	GATE-L	:movetofurni 912633961	0
+B	GATE-R	:movetofurni 906786142	0
